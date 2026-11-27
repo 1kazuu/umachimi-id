@@ -2759,16 +2759,6 @@
       "size": 512
     },
     {
-      "path": "assets/movies/m/Title/title_movie_02.usm",
-      "hash": "e2d40243379a675f770da659f97a6a10bb74b584ccd0a7802e2b84c253b2c0e4",
-      "size": 35746816
-    },
-    {
-      "path": "assets/movies/m/Title/title_movie_02_landscape.usm",
-      "hash": "2ac3e5c25153e0b28d736bbcf5f09941de22e70718c431f029d58cfe505b4bf4",
-      "size": 45148128
-    },
-    {
       "path": "assets/race/storyrace/text/storyrace_020000001.json",
       "hash": "2b146dde798ac2da2272e9d8217413f30d40e3018bc9e7eb2d52b4a8130af4da",
       "size": 1454
@@ -6425,8 +6415,8 @@
     },
     {
       "path": "assets/story/data/04/1114/storytimeline_041114001.json",
-      "hash": "5d74e8956957a220be0119e0d64b71e65a6d1db3e06f1413deba75525ae614e9",
-      "size": 11516
+      "hash": "443b701ca907b7de492e71930146167fb7906aebb672e75f185452ebd13e6b2e",
+      "size": 11520
     },
     {
       "path": "assets/story/data/04/1114/storytimeline_041114002.json",
@@ -8130,7 +8120,7 @@
     },
     {
       "path": "assets/story/data/40/0000/storytimeline_400000008.json",
-      "hash": "55f0ca0273061bddb38ec6e4487d4c4cda00d6b37acfa7d79083d60e57ba773f",
+      "hash": "805ee28a403180eb5296e514dd94082cdeed3c04bee97f96ffc8187bd1bab85b",
       "size": 453
     },
     {
@@ -8210,8 +8200,8 @@
     },
     {
       "path": "assets/story/data/40/0000/storytimeline_400000042.json",
-      "hash": "055e0ae3495126a5e98be6a5ad04d660a721ccec89b8b9a82b365d2353bc469a",
-      "size": 406
+      "hash": "3075085085ebfdbc13453a46cabfc4be8c7efe3aaa968fd5d8c4981d239e17da",
+      "size": 428
     },
     {
       "path": "assets/story/data/40/0000/storytimeline_400000043.json",
@@ -19230,18 +19220,18 @@
     },
     {
       "path": "character_system_text_dict.json",
-      "hash": "1a9609465eef2beddc0a3732604e1afe5d35ddcbb1f5c543fdbed7cd35ccad00",
-      "size": 283448
+      "hash": "43330d2b8968235627e82b1a354b90d236d3a994fc7d2c47575ec546e94aaa63",
+      "size": 283449
     },
     {
       "path": "config.json",
-      "hash": "aefa190b19eb028faab9765bd3ce0866e635f600e0b43e2585e71aae1e141b0f",
-      "size": 5744
+      "hash": "bdd15ea29507f7984c7bc606456787c5f6a233912baab2e8de4f20fb27e1b458",
+      "size": 5741
     },
     {
       "path": "hashed_dict.json",
-      "hash": "b763297d6c8ed2f8e5258b53cc9c147bcd39ddedc1d6700bd9c3a2f6eb8bdb5e",
-      "size": 20268
+      "hash": "93fa5fa724add2e2ecd76edeb1389deaf04256e454620628a527b8d22fd731e2",
+      "size": 21967
     },
     {
       "path": "icon.png",
@@ -19265,8 +19255,8 @@
     },
     {
       "path": "localize_dict.json",
-      "hash": "7ca732d3a4a05154750643d3c2b06b5addf0e7b04a317816262b9272bea817d6",
-      "size": 446909
+      "hash": "95dde89ed057099a04f7499039dd3fa0c80e5889c9c819cb408527d52f9b36cb",
+      "size": 487318
     },
     {
       "path": "race_jikkyo_comment_dict.json",
@@ -19280,13 +19270,13 @@
     },
     {
       "path": "text_data_dict.json",
-      "hash": "36243cedc89f6cb6e0502c9765237a7fbf9254f385821bc8fe24bdcfcb830f6c",
-      "size": 3674366
+      "hash": "a80ded67fb11e5d7c70432d0400098d5ecc0035c9184489759799dba88f07486",
+      "size": 3768856
     },
     {
       "path": "text_settings.json",
-      "hash": "1dd3ee9ea9475356b939931f0421cb1f0fee5a5fe854bf0cbec5827bf0d39ca9",
-      "size": 23125
+      "hash": "3fe9e5302afdf2ab632cf1536b6c0123c655d7774b246b626402c29a115ef192",
+      "size": 25922
     }
   ]
 }
